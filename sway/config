@@ -13,6 +13,7 @@ exec "sleep 5; pactl load-module module-null-sink sink_name=media.sink sink_prop
 exec "sleep 5; pactl load-module module-remap-source master=media.sink.monitor source_name=media source_properties=\"device.description=media\""
 exec "while true;do foot --server;done;"
 exec kdck
+exec transmission-daemon --allowed "127.0.0.1,::1" --no-portmap --watch-dir "${HOME}/dl" --no-incomplete-dir --download-dir "${HOME}/dl" --log-level "info"
 
 #Behaviour
 xwayland disable

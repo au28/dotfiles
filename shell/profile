@@ -12,6 +12,7 @@ export XDG_CURRENT_DESKTOP="sway"
 export GNUPGHOME="${XDG_DATA_HOME}/gnupg"
 export PULSE_COOKIE="${XDG_DATA_HOME}/pulse/cookie"
 export DOCKER_CONFIG="${XDG_STATE_HOME}/docker"
+export TRANSMISSION_HOME="${XDG_STATE_HOME}/transmission"
 
 #Programs
 export EDITOR="emacsclient --tty"
